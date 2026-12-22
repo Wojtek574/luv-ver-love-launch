@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the promotional landing page in the TanStack index route; use a shared invitation helper for the destination and cancellable timer so timing and redirect rules remain testable.
