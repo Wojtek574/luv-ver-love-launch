@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project architecture
-- Keep the promotional landing page in the TanStack index route; use a shared invitation helper for the destination and cancellable timer so timing and redirect rules remain testable.
+- Render the promotional landing page from a shared component in both the index and /profil routes to keep their content identical; use a shared invitation helper for the destination and cancellable timer so timing and redirect rules remain testable.
